@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261129-174854-mdat",
+      "title": "Hime Utsumiya",
+      "commanders": [
+        "Hime Utsumiya"
+      ],
+      "guild": {
+        "id": "FE74034D-213F-E411-863C-E4115BDF481D",
+        "name": "Delayed",
+        "tag": "LATE"
+      },
+      "dateStart": "2026-11-29T09:48:54.000Z",
+      "dateEnd": "2026-11-29T11:02:07.098Z",
+      "dateLabel": "11/29/2026, 5:48:54 PM - 11/29/2026, 7:02:07 PM",
+      "url": "https://mhv-12.github.io/logs/?report=20261129-174854-mdat",
+      "publishedBy": "mhv-12",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 21,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 33,
+        "avgEnemySize": 42
+      }
+    },
+    {
       "id": "20261127-182220-bztz",
       "title": "Mauri The Great, Mauri Xx",
       "commanders": [

@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261130-173400-4zpt",
+      "title": "Mauri The Great",
+      "commanders": [
+        "Mauri The Great"
+      ],
+      "guild": {
+        "id": "7795AC53-EB5D-F111-BB0A-0225ACD401EB",
+        "name": "Adequate Content",
+        "tag": "AC"
+      },
+      "dateStart": "2026-11-30T09:34:00.000Z",
+      "dateEnd": "2026-11-30T10:49:49.959Z",
+      "dateLabel": "11/30/2026, 5:34:00 PM - 11/30/2026, 6:49:49 PM",
+      "url": "https://mhv-12.github.io/logs/?report=20261130-173400-4zpt",
+      "publishedBy": "mhv-12",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 22,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 18,
+        "avgEnemySize": 23
+      }
+    },
+    {
       "id": "20261129-174854-mdat",
       "title": "Hime Utsumiya",
       "commanders": [

@@ -5,9 +5,43 @@
   "glassSurfaces": true,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.2"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261206-181342-u5vr",
+      "title": "Hime Utsumiya",
+      "commanders": [
+        "Hime Utsumiya"
+      ],
+      "guild": {
+        "id": "FE74034D-213F-E411-863C-E4115BDF481D",
+        "name": "Delayed",
+        "tag": "LATE"
+      },
+      "dateStart": "2026-12-06T10:13:42.000Z",
+      "dateEnd": "2026-12-06T10:59:13.117Z",
+      "dateLabel": "12/6/2026, 6:13:42 PM - 12/6/2026, 6:59:13 PM",
+      "url": "https://mhv-12.github.io/logs/?report=20261206-181342-u5vr",
+      "publishedBy": "mhv-12",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 31,
+            "color": "#64748b"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 11,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 22,
+        "avgEnemySize": 19
+      }
+    },
     {
       "id": "20261203-175856-w70o",
       "title": "Erza Knightwálkér",
